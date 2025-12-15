@@ -40,7 +40,7 @@ function getMean(numbers) {
  */
 function getMin(numbers) {
   if (numbers.length === 0) {
-    return 0;
+    return [];
   }
 
   let min = Infinity;
@@ -57,7 +57,7 @@ function getMin(numbers) {
  */
 function getMax(numbers) {
   if (numbers.length === 0) {
-    return 0;
+    return [];
   }
   let max = -Infinity;
   for (let i = 0; i < numbers.length; i++) {
@@ -83,7 +83,7 @@ function getRange(numbers) {
 function getEvens(numbers) {
   let evens = [];
   if (numbers.length === 0) {
-    return [];
+    return evens;
   }
   for (let i = 0; i < numbers.length; i++) {
     if (numbers[i] % 2 === 0) {
@@ -99,7 +99,7 @@ function getEvens(numbers) {
 function getOdds(numbers) {
   let odds = [];
   if (numbers.length === 0) {
-    return [];
+    return odds;
   }
   for (let i = 0; i < numbers.length; i++) {
     if (numbers[i] % 2 !== 0) {
